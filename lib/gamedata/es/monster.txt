@@ -1493,7 +1493,7 @@ experience:8
 blow:BITE:HURT:1d5
 desc:Es un lagarto acorazado con un mordisco potente.
 
-name:explorador
+name:cazador
 base:person
 color:W
 speed:110
@@ -9573,7 +9573,7 @@ flags:DROP_60
 flags:IM_ELEC
 desc:Una extraña criatura fantasmal parecida a un troll.
 
-name:fantasma
+name:aparición
 base:ghost
 color:P
 speed:120
@@ -11195,7 +11195,7 @@ desc:Un señor de todo lo natural, experto en las artes místicas. Es un maestro
 desc: de las artes marciales y está en armonía con la naturaleza, capaz de pedir
 desc: ayuda a la naturaleza si es necesario.
 
-name:sombra
+name:espectro sombrío
 base:ghost
 color:D
 speed:120
@@ -11323,7 +11323,7 @@ spells:BR_SOUN
 desc:Una enorme forma de dragón envuelta en un nimbo de luz. Su rugido te aturde
 desc: y ensordece.
 
-name:sabueso infernal
+name:sabueso del inframundo
 base:zephyr hound
 color:G
 speed:120

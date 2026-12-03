@@ -11,141 +11,141 @@
 
 ##### Remap the player icon #####
 
-?:[AND [EQU $CLASS Warrior] [EQU $RACE Human] ]
+?:[AND [EQU $CLASS Guerrero] [EQU $RACE Humano] ]
 monster:<player>:0x9B:0x80
-?:[AND [EQU $CLASS Warrior] [EQU $RACE Half-Elf] ]
+?:[AND [EQU $CLASS Guerrero] [EQU $RACE Semielfo] ]
 monster:<player>:0x9B:0x81
-?:[AND [EQU $CLASS Warrior] [EQU $RACE Elf] ]
+?:[AND [EQU $CLASS Guerrero] [EQU $RACE Elfo] ]
 monster:<player>:0x9B:0x82
-?:[AND [EQU $CLASS Warrior] [EQU $RACE Hobbit] ]
+?:[AND [EQU $CLASS Guerrero] [EQU $RACE Hobbit] ]
 monster:<player>:0x9B:0x83
-?:[AND [EQU $CLASS Warrior] [EQU $RACE Gnome] ]
+?:[AND [EQU $CLASS Guerrero] [EQU $RACE Gnomo] ]
 monster:<player>:0x9B:0x84
-?:[AND [EQU $CLASS Warrior] [EQU $RACE Dwarf] ]
+?:[AND [EQU $CLASS Guerrero] [EQU $RACE Enano] ]
 monster:<player>:0x9B:0x85
-?:[AND [EQU $CLASS Warrior] [EQU $RACE Half-Orc] ]
+?:[AND [EQU $CLASS Guerrero] [EQU $RACE Semiorco] ]
 monster:<player>:0x9B:0x86
-?:[AND [EQU $CLASS Warrior] [EQU $RACE Half-Troll] ]
+?:[AND [EQU $CLASS Guerrero] [EQU $RACE Semitroll] ]
 monster:<player>:0x9B:0x87
-?:[AND [EQU $CLASS Warrior] [EQU $RACE Dunadan] ]
+?:[AND [EQU $CLASS Guerrero] [EQU $RACE Dúnadan] ]
 monster:<player>:0x9B:0x88
-?:[AND [EQU $CLASS Warrior] [EQU $RACE High-Elf] ]
+?:[AND [EQU $CLASS Guerrero] [EQU $RACE Alto Elfo] ]
 monster:<player>:0x9B:0x89
-?:[AND [EQU $CLASS Warrior] [EQU $RACE Kobold] ]
+?:[AND [EQU $CLASS Guerrero] [EQU $RACE Kobold] ]
 monster:<player>:0x9B:0x8A
 
-?:[AND [EQU $CLASS Mage] [EQU $RACE Human] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Humano] ]
 monster:<player>:0x9B:0x90
-?:[AND [EQU $CLASS Mage] [EQU $RACE Half-Elf] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Semielfo] ]
 monster:<player>:0x9B:0x91
-?:[AND [EQU $CLASS Mage] [EQU $RACE Elf] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Elfo] ]
 monster:<player>:0x9B:0x92
-?:[AND [EQU $CLASS Mage] [EQU $RACE Hobbit] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Hobbit] ]
 monster:<player>:0x9B:0x93
-?:[AND [EQU $CLASS Mage] [EQU $RACE Gnome] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Gnomo] ]
 monster:<player>:0x9B:0x94
-?:[AND [EQU $CLASS Mage] [EQU $RACE Dwarf] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Enano] ]
 monster:<player>:0x9B:0x95
-?:[AND [EQU $CLASS Mage] [EQU $RACE Half-Orc] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Semiorco] ]
 monster:<player>:0x9B:0x96
-?:[AND [EQU $CLASS Mage] [EQU $RACE Half-Troll] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Semitroll] ]
 monster:<player>:0x9B:0x97
-?:[AND [EQU $CLASS Mage] [EQU $RACE Dunadan] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Dúnadan] ]
 monster:<player>:0x9B:0x98
-?:[AND [EQU $CLASS Mage] [EQU $RACE High-Elf] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Alto Elfo] ]
 monster:<player>:0x9B:0x99
-?:[AND [EQU $CLASS Mage] [EQU $RACE Kobold] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Kobold] ]
 monster:<player>:0x9B:0x9A
 
-?:[AND [EQU $CLASS Priest] [EQU $RACE Human] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Humano] ]
 monster:<player>:0x9C:0x80
-?:[AND [EQU $CLASS Priest] [EQU $RACE Half-Elf] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Semielfo] ]
 monster:<player>:0x9C:0x81
-?:[AND [EQU $CLASS Priest] [EQU $RACE Elf] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Elfo] ]
 monster:<player>:0x9C:0x82
-?:[AND [EQU $CLASS Priest] [EQU $RACE Hobbit] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Hobbit] ]
 monster:<player>:0x9C:0x83
-?:[AND [EQU $CLASS Priest] [EQU $RACE Gnome] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Gnomo] ]
 monster:<player>:0x9C:0x84
-?:[AND [EQU $CLASS Priest] [EQU $RACE Dwarf] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Enano] ]
 monster:<player>:0x9C:0x85
-?:[AND [EQU $CLASS Priest] [EQU $RACE Half-Orc] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Semiorco] ]
 monster:<player>:0x9C:0x86
-?:[AND [EQU $CLASS Priest] [EQU $RACE Half-Troll] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Semitroll] ]
 monster:<player>:0x9C:0x87
-?:[AND [EQU $CLASS Priest] [EQU $RACE Dunadan] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Dúnadan] ]
 monster:<player>:0x9C:0x88
-?:[AND [EQU $CLASS Priest] [EQU $RACE High-Elf] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Alto Elfo] ]
 monster:<player>:0x9C:0x89
-?:[AND [EQU $CLASS Priest] [EQU $RACE Kobold] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Kobold] ]
 monster:<player>:0x9C:0x8A
 
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Human] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Humano] ]
 monster:<player>:0x9C:0x90
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Half-Elf] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Semielfo] ]
 monster:<player>:0x9C:0x91
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Elf] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Elfo] ]
 monster:<player>:0x9C:0x92
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Hobbit] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Hobbit] ]
 monster:<player>:0x9C:0x93
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Gnome] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Gnomo] ]
 monster:<player>:0x9C:0x94
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Dwarf] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Enano] ]
 monster:<player>:0x9C:0x95
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Half-Orc] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Semiorco] ]
 monster:<player>:0x9C:0x96
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Half-Troll] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Semitroll] ]
 monster:<player>:0x9C:0x97
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Dunadan] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Dúnadan] ]
 monster:<player>:0x9C:0x98
-?:[AND [EQU $CLASS Rogue] [EQU $RACE High-Elf] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Alto Elfo] ]
 monster:<player>:0x9C:0x99
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Kobold] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Kobold] ]
 monster:<player>:0x9C:0x9A
 
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Human] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Humano] ]
 monster:<player>:0x9D:0x80
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Half-Elf] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Semielfo] ]
 monster:<player>:0x9D:0x81
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Elf] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Elfo] ]
 monster:<player>:0x9D:0x82
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Hobbit] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Hobbit] ]
 monster:<player>:0x9D:0x83
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Gnome] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Gnomo] ]
 monster:<player>:0x9D:0x84
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Dwarf] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Enano] ]
 monster:<player>:0x9D:0x85
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Half-Orc] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Semiorco] ]
 monster:<player>:0x9D:0x86
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Half-Troll] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Semitroll] ]
 monster:<player>:0x9D:0x87
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Dunadan] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Dúnadan] ]
 monster:<player>:0x9D:0x88
-?:[AND [EQU $CLASS Ranger] [EQU $RACE High-Elf] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Alto Elfo] ]
 monster:<player>:0x9D:0x89
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Kobold] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Kobold] ]
 monster:<player>:0x9D:0x8A
 
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Human] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Humano] ]
 monster:<player>:0x9D:0x90
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Half-Elf] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Semielfo] ]
 monster:<player>:0x9D:0x91
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Elf] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Elfo] ]
 monster:<player>:0x9D:0x92
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Hobbit] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Hobbit] ]
 monster:<player>:0x9D:0x93
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Gnome] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Gnomo] ]
 monster:<player>:0x9D:0x94
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Dwarf] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Enano] ]
 monster:<player>:0x9D:0x95
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Half-Orc] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Semiorco] ]
 monster:<player>:0x9D:0x96
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Half-Troll] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Semitroll] ]
 monster:<player>:0x9D:0x97
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Dunadan] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Dúnadan] ]
 monster:<player>:0x9D:0x98
-?:[AND [EQU $CLASS Paladin] [EQU $RACE High-Elf] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Alto Elfo] ]
 monster:<player>:0x9D:0x99
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Kobold] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Kobold] ]
 monster:<player>:0x9D:0x9A
 

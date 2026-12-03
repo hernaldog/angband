@@ -16,81 +16,81 @@
 
 
 ##### Human Classes #####
-?:[EQU $CLASS Warrior]
+?:[EQU $CLASS Guerrero]
 monster:<player>:0x83:0x87 #  
-?:[AND [EQU $CLASS Warrior] [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Guerrero] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xAE #  
-?:[EQU $CLASS Mage]
+?:[EQU $CLASS Mago]
 monster:<player>:0x83:0x81 #  
-?:[AND [EQU $CLASS Mage] [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Mago] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xAF #  
-?:[EQU $CLASS Priest]
+?:[EQU $CLASS Sacerdote]
 monster:<player>:0x83:0x84 #  
-?:[AND [EQU $CLASS Priest] [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xB0 #  
-?:[EQU $CLASS Rogue]
+?:[EQU $CLASS Pícaro]
 monster:<player>:0x83:0x86 #  
-?:[AND [EQU $CLASS Rogue] [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xB1 #  
-?:[EQU $CLASS Ranger]
+?:[EQU $CLASS Explorador]
 monster:<player>:0x83:0x85 #  
-?:[AND [EQU $CLASS Ranger] [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Explorador] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xB2 #  
-?:[EQU $CLASS Paladin]
+?:[EQU $CLASS Paladín]
 monster:<player>:0x83:0x83 #  
-?:[AND [EQU $CLASS Paladin] [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Paladín] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xB3 #  
 
 ##### Half-Elf Classes #####
-?:[EQU $RACE Half-Elf]
+?:[EQU $RACE Semielfo]
 monster:<player>:0x83:0x97 #  
-?:[AND [EQU $RACE Half-Elf] [EQU $GENDER Female] ]
+?:[AND [EQU $RACE Semielfo] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xB5 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Half-Elf] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Semielfo] ]
 monster:<player>:0x83:0x91 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Half-Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Semielfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xB6 #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Half-Elf] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Semielfo] ]
 monster:<player>:0x83:0x94 #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Half-Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Semielfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xB7 #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Half-Elf] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Semielfo] ]
 monster:<player>:0x83:0x96 #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Half-Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Semielfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xB8 #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Half-Elf] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Semielfo] ]
 monster:<player>:0x83:0x95 #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Half-Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Semielfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xB9 #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Half-Elf] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Semielfo] ]
 monster:<player>:0x83:0x93 #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Half-Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Semielfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xBA #  
 
 ##### Elf Classes #####
-?:[EQU $RACE Elf]
+?:[EQU $RACE Elfo]
 monster:<player>:0x83:0x97 #  
-?:[AND [EQU $RACE Elf] [EQU $GENDER Female] ]
+?:[AND [EQU $RACE Elfo] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xB5 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Elf] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Elfo] ]
 monster:<player>:0x83:0x91 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Elfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xB6 #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Elf] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Elfo] ]
 monster:<player>:0x83:0x94 #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Elfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xB7 #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Elf] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Elfo] ]
 monster:<player>:0x83:0x96 #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Elfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xB8 #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Elf] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Elfo] ]
 monster:<player>:0x83:0x95 #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Elfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xB9 #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Elf] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Elfo] ]
 monster:<player>:0x83:0x93 #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Elfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xBA #  
 
 ##### Hobbit Classes #####
@@ -98,181 +98,181 @@ monster:<player>:0x84:0xBA #
 monster:<player>:0x83:0x9F #  
 ?:[AND [EQU $RACE Hobbit] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xBC #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Hobbit] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Hobbit] ]
 monster:<player>:0x83:0x98 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Hobbit]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Hobbit]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xBD #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Hobbit] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Hobbit] ]
 monster:<player>:0x83:0x9C #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Hobbit]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Hobbit]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xBE #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Hobbit] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Hobbit] ]
 monster:<player>:0x83:0x9E #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Hobbit]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Hobbit]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xBF #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Hobbit] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Hobbit] ]
 monster:<player>:0x83:0x9D #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Hobbit]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Hobbit]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xC0 #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Hobbit] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Hobbit] ]
 monster:<player>:0x83:0x9B #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Hobbit]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Hobbit]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xC1 #  
 
 ##### Gnome Classes #####
-?:[EQU $RACE Gnome]
+?:[EQU $RACE Gnomo]
 monster:<player>:0x83:0xC7 #  
-?:[AND [EQU $RACE Gnome] [EQU $GENDER Female] ]
+?:[AND [EQU $RACE Gnomo] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xC3 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Gnome] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Gnomo] ]
 monster:<player>:0x83:0xC1 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Gnome]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Gnomo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xC4 #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Gnome] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Gnomo] ]
 monster:<player>:0x83:0xC4 #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Gnome]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Gnomo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xC5 #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Gnome] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Gnomo] ]
 monster:<player>:0x83:0xC6 #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Gnome]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Gnomo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xC6 #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Gnome] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Gnomo] ]
 monster:<player>:0x83:0xC5 #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Gnome]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Gnomo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xC7 #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Gnome] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Gnomo] ]
 monster:<player>:0x83:0xC3 #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Gnome]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Gnomo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xC8 #  
 
 ##### Dwarf Classes #####
-?:[EQU $RACE Dwarf]
+?:[EQU $RACE Enano]
 monster:<player>:0x83:0xAF #  
-?:[AND [EQU $RACE Dwarf] [EQU $GENDER Female] ]
+?:[AND [EQU $RACE Enano] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xCA #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Dwarf] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Enano] ]
 monster:<player>:0x83:0xA8 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Dwarf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Enano]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xCB #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Dwarf] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Enano] ]
 monster:<player>:0x83:0xAC #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Dwarf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Enano]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xCC #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Dwarf] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Enano] ]
 monster:<player>:0x83:0xAE #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Dwarf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Enano]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xCD #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Dwarf] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Enano] ]
 monster:<player>:0x83:0xAD #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Dwarf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Enano]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xCE #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Dwarf] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Enano] ]
 monster:<player>:0x83:0xAB #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Dwarf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Enano]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xCF #  
 
 ##### Half-Orc Classes #####
-?:[EQU $RACE Half-Orc]
+?:[EQU $RACE Semiorco]
 monster:<player>:0x83:0xB7 #  
-?:[AND [EQU $RACE Half-Orc] [EQU $GENDER Female] ]
+?:[AND [EQU $RACE Semiorco] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xD1 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Half-Orc] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Semiorco] ]
 monster:<player>:0x83:0xB1 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Half-Orc]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Semiorco]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xD2 #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Half-Orc] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Semiorco] ]
 monster:<player>:0x83:0xB4 #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Half-Orc]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Semiorco]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xD3 #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Half-Orc] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Semiorco] ]
 monster:<player>:0x83:0xB6 #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Half-Orc]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Semiorco]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xD4 #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Half-Orc] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Semiorco] ]
 monster:<player>:0x83:0xB5 #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Half-Orc]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Semiorco]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xD5 #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Half-Orc] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Semiorco] ]
 monster:<player>:0x83:0xB3 #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Half-Orc]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Semiorco]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xD6 #  
 
 ##### Half-Troll Classes #####
-?:[EQU $RACE Half-Troll]
+?:[EQU $RACE Semitroll]
 monster:<player>:0x83:0xBF #  
-?:[AND [EQU $RACE Half-Troll] [EQU $GENDER Female] ]
+?:[AND [EQU $RACE Semitroll] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xD8 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Half-Troll] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Semitroll] ]
 monster:<player>:0x83:0xB8 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Half-Troll]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Semitroll]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xD9 #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Half-Troll] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Semitroll] ]
 monster:<player>:0x83:0xBC #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Half-Troll]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Semitroll]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xDA #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Half-Troll] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Semitroll] ]
 monster:<player>:0x83:0xBE #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Half-Troll]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Semitroll]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xDB #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Half-Troll] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Semitroll] ]
 monster:<player>:0x83:0xBD #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Half-Troll]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Semitroll]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xDC #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Half-Troll] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Semitroll] ]
 monster:<player>:0x83:0xBB #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Half-Troll]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Semitroll]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xDD #  
 
 ##### Dunadan Classes #####
-?:[EQU $RACE Dunadan]
+?:[EQU $RACE Dúnadan]
 monster:<player>:0x83:0xA7 #  
-?:[AND [EQU $RACE Dunadan] [EQU $GENDER Female] ]
+?:[AND [EQU $RACE Dúnadan] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xDF #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Dunadan] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Dúnadan] ]
 monster:<player>:0x83:0xA1 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Dunadan]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Dúnadan]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xE0 #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Dunadan] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Dúnadan] ]
 monster:<player>:0x83:0xA4 #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Dunadan]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Dúnadan]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xE1 #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Dunadan] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Dúnadan] ]
 monster:<player>:0x83:0xA6 #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Dunadan]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Dúnadan]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xE2 #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Dunadan] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Dúnadan] ]
 monster:<player>:0x83:0xA5 #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Dunadan]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Dúnadan]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xE3 #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Dunadan] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Dúnadan] ]
 monster:<player>:0x83:0xA3 #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Dunadan]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Dúnadan]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xE4 #  
 
 ##### High-Elf Classes #####
-?:[EQU $RACE High-Elf]
+?:[EQU $RACE Alto Elfo]
 monster:<player>:0x83:0xCF #  
-?:[AND [EQU $RACE High-Elf] [EQU $GENDER Female] ]
+?:[AND [EQU $RACE Alto Elfo] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xE6 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE High-Elf] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Alto Elfo] ]
 monster:<player>:0x83:0xC8 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE High-Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Alto Elfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xE7 #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE High-Elf] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Alto Elfo] ]
 monster:<player>:0x83:0xCC #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE High-Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Alto Elfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xE8 #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE High-Elf] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Alto Elfo] ]
 monster:<player>:0x83:0xCE #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE High-Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Alto Elfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xE9 #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE High-Elf] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Alto Elfo] ]
 monster:<player>:0x83:0xCD #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE High-Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Alto Elfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xEA #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE High-Elf] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Alto Elfo] ]
 monster:<player>:0x83:0xCB #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE High-Elf]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Alto Elfo]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xEB #  
 
 ##### Kobold Classes #####
@@ -280,23 +280,23 @@ monster:<player>:0x84:0xEB #
 monster:<player>:0x83:0xD7 #  
 ?:[AND [EQU $RACE Kobold] [EQU $GENDER Female] ]
 monster:<player>:0x84:0xED #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Kobold] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Kobold] ]
 monster:<player>:0x83:0xD1 #  
-?:[AND [EQU $CLASS Mage] [EQU $RACE Kobold]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Mago] [EQU $RACE Kobold]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xEE #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Kobold] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Kobold] ]
 monster:<player>:0x83:0xD4 #  
-?:[AND [EQU $CLASS Priest] [EQU $RACE Kobold]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Sacerdote] [EQU $RACE Kobold]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xEF #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Kobold] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Kobold] ]
 monster:<player>:0x83:0xD6 #  
-?:[AND [EQU $CLASS Rogue] [EQU $RACE Kobold]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Pícaro] [EQU $RACE Kobold]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xF0 #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Kobold] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Kobold] ]
 monster:<player>:0x83:0xD5 #  
-?:[AND [EQU $CLASS Ranger] [EQU $RACE Kobold]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Explorador] [EQU $RACE Kobold]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xF1 #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Kobold] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Kobold] ]
 monster:<player>:0x83:0xD3 #  
-?:[AND [EQU $CLASS Paladin] [EQU $RACE Kobold]  [EQU $GENDER Female] ]
+?:[AND [EQU $CLASS Paladín] [EQU $RACE Kobold]  [EQU $GENDER Female] ]
 monster:<player>:0x84:0xF2 #  
