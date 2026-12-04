@@ -7301,7 +7301,7 @@ msgid "There is a searing blast of light!"
 msgstr "¡Hay un cegador destello de luz!"
 
 msgid "commands you to return."
-msgstr "te ordena regresar."
+msgstr "te teletransporta a su lado."
 
 msgid "teleports you away."
 msgstr "te teletransporta."

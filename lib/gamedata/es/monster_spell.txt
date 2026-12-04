@@ -1001,8 +1001,8 @@ hit:100
 effect:TELEPORT_TO
 lore:teletransportarte hacia sí
 lore-color-base:Yellow
-message-vis:{name} {target} ordena regresar.
-message-invis:Algo te ordena que regreses.
+message-vis:{name} {target} teletransporta a su lado.
+message-invis:Algo te teletransporta a su lado.
 
 name:TELE_SELF_TO
 msgt:TELEPORT
