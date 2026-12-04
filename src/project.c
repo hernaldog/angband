@@ -588,6 +588,12 @@ bool project(struct source origin, int rad, struct loc finish,
 	int n1y = 0;
 	int n1x = 0;
 
+	/* ===== DAÑO X3 HECHIZOS DEL JUGADOR (TESTING) - ELIMINAR ANTES DE COMPILAR FINAL ===== */
+	if (origin.what == SRC_PLAYER) {
+		dam *= 3;
+	}
+	/* ===== FIN DAÑO X3 HECHIZOS DEL JUGADOR (TESTING) ===== */
+
 	/* Assume the player sees nothing */
 	bool notice = false;
 

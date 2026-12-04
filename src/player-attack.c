@@ -845,6 +845,10 @@ bool py_attack_real(struct player *p, struct loc grid, bool *fear)
 		dmg += player_damage_bonus(&p->state);
 	}
 
+	/* ===== DAÑO X3 CUERPO A CUERPO (TESTING) - ELIMINAR ANTES DE COMPILAR FINAL ===== */
+	dmg *= 3;
+	/* ===== FIN DAÑO X3 CUERPO A CUERPO (TESTING) ===== */
+
 	/* Substitute shape-specific blows for shapechanged players */
 	if (player_is_shapechanged(p)) {
 		int choice = randint0(p->shape->num_blows);
